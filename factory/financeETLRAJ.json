@@ -1,0 +1,16 @@
+{
+	"name": "financeETLRAJ",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "7109c043-bdab-4c10-90cf-4c77c0cbbc39",
+		"tenantId": "ee6503b4-2c35-421c-9674-8cf13b2e8a9b"
+	}
+}
